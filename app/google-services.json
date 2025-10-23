@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "135065768455",
+    "project_id": "denitri-d992b",
+    "storage_bucket": "denitri-d992b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135065768455:android:2ce1cbb2423b27172fd0a2",
+        "android_client_info": {
+          "package_name": "com.example.denitri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdS3t7OqeoN_S095rJVhQMk2BOLOqWAoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
