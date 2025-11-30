@@ -1,6 +1,8 @@
 package com.example.denitri
 
 import android.os.Bundle
+import android.content.Intent
+import com.google.firebase.auth.FirebaseAuth
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -18,10 +20,15 @@ class MainActivity : AppCompatActivity() {
     // 1. La variable 'binding' DEBE estar DENTRO de la clase.
     private lateinit var binding: ActivityMainBinding
 
+    private lateinit var firebaseAuth: FirebaseAuth
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        firebaseAuth = FirebaseAuth.getInstance()
+        comprobarSesion()
 
         // 2. Muestra el fragmento inicial cuando la actividad se crea.
         verFragmentInicio()
@@ -58,6 +65,14 @@ class MainActivity : AppCompatActivity() {
             }
         }
     } // <-- Aquí termina el método onCreate
+
+
+    private fun comprobarSesion(){
+        if (firebaseAuth.currentUser == null){
+            startActivity(Intent(this, OpcionesLogin::class.java))
+            finishAffinity()
+        }
+    }
 
     // 5. TODAS estas funciones deben estar DENTRO de MainActivity, pero FUERA de onCreate.
     private fun verFragmentInicio() {

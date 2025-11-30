@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "135065768455",
+    "firebase_url": "https://denitri-d992b-default-rtdb.firebaseio.com",
     "project_id": "denitri-d992b",
     "storage_bucket": "denitri-d992b.firebasestorage.app"
   },
@@ -12,7 +13,20 @@
           "package_name": "com.example.denitri"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "135065768455-ag4k30ovbjmvqgtmum20l5mtd388m4a3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.denitri",
+            "certificate_hash": "42883ea65ab96c2e7dff5d9ce10ec592e5b9a0c4"
+          }
+        },
+        {
+          "client_id": "135065768455-d0hd9qfcmkiehtdbu21omk6eip15q3us.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBdS3t7OqeoN_S095rJVhQMk2BOLOqWAoE"
@@ -20,7 +34,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "135065768455-d0hd9qfcmkiehtdbu21omk6eip15q3us.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

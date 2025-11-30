@@ -88,12 +88,12 @@
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.button.MaterialButton
-           id="@+id/Btn_registrarse"
+            android:id="@+id/btnregistrarse"
             android:text="@string/Btn_registrarse"
             android:textAllCaps="true"
             android:layout_marginTop="15dp"
             android:layout_width="180dp"
-            android:layout_height="@dimen/m_buttom_height"/>
+            android:layout_height="48dp"/>
 
     </androidx.appcompat.widget.LinearLayoutCompat>
 
